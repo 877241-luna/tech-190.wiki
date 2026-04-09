@@ -1,3 +1,5 @@
 Welcome to the tech-190 wiki! by Jonathan Greenbaum
 
-this is the journal I will use for video game development
+this is the journal I will use for video game development.
+
+I had installed the unity software for my computer and everything needed for this class. I started messing around with the tutorials to see how it works. I then started to work on the flappy bird project. I learned how to import assets and how to use C++ in coding on a basic level. While I’m not entirely sure how it works I know some of the basics. I realised it’s way more complicated than HTML 5 in terms of complexity and overall design but I hope I can better understand it with time. It did give me time to figure out what I want my game to be about. It sounds ambitious but I already have a name for it, the name I currently have for it is called SkateShot. Mixing skateboarding with a third person shooter. There are still a lot of things I don’t understand but I believe with dedication I can have a bright future in game design.

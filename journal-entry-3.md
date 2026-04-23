@@ -1,0 +1,3 @@
+log entry 3
+
+I have now started to figure out what exactly I want in my game, it was a struggle to figure out what my GDD needed. mainly because the teacher never responded to any of my messages on what it should include. I currently am now learning to use blender and have already started to design my main character. I have also looked into pre-existing video game C-script in order to get the game to funtion how I want it to. next step after the model will be to build a map for the prototype build.
